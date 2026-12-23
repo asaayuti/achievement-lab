@@ -6,3 +6,4 @@ Laboratorium kecil untuk eksperimen profil GitHub: catatan, dokumentasi, dan eks
 
 - [`README.md`](README.md) — halaman ini
 - [`ACHIEVEMENTS.md`](ACHIEVEMENTS.md) — daftar target achievement GitHub
+- [`CONTRIBUTORS.md`](CONTRIBUTORS.md) — daftar kontributor
